@@ -20,7 +20,7 @@ I have solved **300+ problems on LeetCode** and completed a **100-day coding str
 ---
 
 # 🌐 Socials:
-[![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/www.reddit.com/u/Logical_Sun997)
+[![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://www.reddit.com/u/Logical_Sun997)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:planetlanulo01@gmail.com)
 
 ---
